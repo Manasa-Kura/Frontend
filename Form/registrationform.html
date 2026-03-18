@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=10, initial-scale=0">
+    <title>DOM Practice</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body id="first">
+    <div class="form-container">
+    <form>
+    <h1 id="heading">REGISTRATION FORM</h1>
+    <hr>
+    <label for="username">Enter Username:</label>
+    <input type="text" name="username" id="username" placeholder="username" required>
+    <br><br>
+    <label for="password">Enter Password:</label>
+    <input type="text" name="password" id="'password" placeholder="password" required>
+    <br><br>
+    <label for="email">Enter Email:</label>
+    <input type="text" name="email" id="email" placeholder="email" required>
+    <br><br>
+    <label for="Phone">Enter Phone number:</label>
+    <input type="text" name="phone" id="phone" placeholder="phone" required>
+    <br><br>
+    <label for="text">Gender:</label>
+    <br>
+    <div class="radio-group" id="tree">
+    <input type="radio" name="Gender" id="option1" value="Male"  required >
+    <label for="option1">Male</label><br>
+    <input type="radio" name="Gender" id="option2" value="Female" required>
+    <label for="option2">Female</label>
+    </div>
+    <br><br>
+    <label for="cgpa">CGPA:</label>
+    <input type="text" name="cgpa" id="cgpa" placeholder="cgpa" required>
+    <br><br>
+    <label for="role">Role:</label>
+    <br>
+    <div class="radio-group" >
+    <input type="radio" name="role" id="option1" value="Full-Stack"  required >
+    <label for="option1">Full-Stack</label>
+    <br>
+    <input type="radio" name="role" id="option2" value="AI Engineer" required>
+    <label for="option1">AI Engineer</label>
+    <br><br>
+    </div>
+    <label for="skills">Skills:</label><br>
+    <textarea name="skills" id="skills" rows="5" cols="20"></textarea>
+    <br><br>
+    <button type="submit">submit</button>
+    <hr>
+    <script src="javascript1.js"></script>
+    </form>
+    </div>
+</body>
+</html>

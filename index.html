@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web Page</title>
+</head>
+<body>
+      <form>
+        <h1>Html Forms</h1>
+        <label for="username">Enter Username</label>
+        <input type="text" id="username" name="username" placeholder="username" required>
+        <br><br>
+        <label for="email">Enter Email</label>
+        <input type="email" id="email" name="email" placeholder="give email" required>
+        <br><br>
+        <label for="password">Enter Password</label>
+        <input type="password" id="password" name="password" placeholder="choose password" required>
+
+        <p>Select Your Age</p>
+        <input type="radio" name="age" id="option1" value="0-25">
+        <label for="option1">0-25</label><br>
+        <input type="radio" name="age" id="option2" value="26-50">
+        <label for="option2">26-50</label><br>
+        <input type="radio" name="age" id="option3" value="50+">
+        <label for="option3">50+</label>
+        <br><br>
+
+        <label for="Security">Security Question</label>
+        <select id="question" name="question">
+            <option value="q1">where is your native place</option>
+            <option value="q2">what is your favourite food</option>
+            <option value="q3">your dog name</option>
+        </select>
+        <br><br>
+        <label for="answer">Security Question Answer:</label>
+        <input type="text" name="answer" id="answer">
+        <br><br>
+        <label for="bio">Your Bio:</label><br>
+        <textarea name="bio" id="bio" cols="50" rows="5" placeholder="about you ..."></textarea>
+        <br><br>
+        <input type="submit" value="submit the form">
+      </form>
+</body>
+</html>

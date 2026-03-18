@@ -1,0 +1,32 @@
+#heading{
+    font-style: italic;
+    text-align: center;
+    color: black;
+    background-color: rgb(243, 244, 232);
+}
+p{
+    font-style: normal;
+    text-align: center;
+    color: black;
+}
+body{
+    background-color: gray;
+    justify-content: center;
+    align-items: center;
+    display:flex;
+}
+.form-container {
+    background-color: #f1c5b578;
+    padding: 20px;
+    width: 500px;
+    border-radius: 8px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+}
+.radio-group label{
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+}

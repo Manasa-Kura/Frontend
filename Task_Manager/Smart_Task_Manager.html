@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart_Task_Manager</title>
+    <link rel="stylesheet" href="Smart_Task_Manager.css">
+</head>
+<body>
+    <form>
+        <h3>Smart Task Manager App</h3>
+        <label for="taskname">Task Name:</label>
+        <input type="text" name="taskname" id="taskname" placeholder="taskname" required><br><br>
+        <label for="description">Description:</label><br>
+        <textarea name="description" id="description"></textarea><br><br>
+        <label for="select">Priority:</label>
+        <select name="priority" id="priority">
+            <option value="LOW">LOW</option>
+            <option value="MEDIUM">MEDIUM</option>
+            <option value="HIGH">HIGH</option>
+        </select><br><br>
+        <label for="duedate">Due Date:</label>
+        <input type="text" name="duedate" id="duedate" placeholder="duedate" required><br><br>
+        <div>
+            <label for="text">Status:</label><br>
+            <input type="checkbox" name="Skills" value="Started">Started <br>
+            <input type="checkbox" name="Skills" value="InProgress">In Progress <br>
+            <input type="checkbox" name="Skills" value="Completed">Cmpleted <br>
+        </div><br>
+        <button type="submit">TASK</button>
+        <button type="reset">Reset</button>
+    </form>
+    <table>
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Priority</th>
+            <th>Due Date</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody">
+    </tbody>
+    </table>
+    <script src="Smart_Task_Manager.js"></script>
+</body>
+</html>
